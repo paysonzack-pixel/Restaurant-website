@@ -1,0 +1,99 @@
+
+
+body{
+background-color: #553018;
+color: #fbf9f9;
+}
+
+.logo {
+  width: 40px;    
+  height: auto;
+  display: block;
+  margin: 0 auto 10px;   
+}
+
+.hero-section {
+  position: relative;
+  background-image: url('https://res.cloudinary.com/djgsubdsz/image/upload/v1763468002/chicken-tomato-sauce-with-rice_1_-min_dialja.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;        /* control the height here */
+  margin: 50px 20px;       /* space from edges */
+  padding: 40px;
+  margin: 50px;
+  margin-top: 15%;
+}
+
+#menu{
+background-color: #ffffff;
+margin-bottom: 5;
+color: black;
+width: 92.2%;
+margin-left: 4%;
+}
+
+.menu-card {
+  
+  position: relative;
+  border: none;
+  width: 98%; 
+}
+
+.menu-card .card-img-top {
+  margin-left: 4%;
+  height: 390px;
+  object-fit: cover;
+}
+
+.menu-card .btn {
+  background-color: gold;
+  color: #000000;
+  border: none;
+}
+
+.about-left .btn {
+  background-color: gold;
+  color: #000000;
+  border: none;
+}
+
+  #About{
+background-color: #ffffff;
+color: black;
+width: 92.2%;
+margin-left: 4%;
+border-radius: 5px;
+}
+
+#Contact{
+     padding: 20px;
+    width: 55%;
+    display: flex;
+   
+    justify-content: center;
+    border-radius: 15px;
+    margin-left: 21%;
+    margin-top: 4%;
+    background-color:#FAFAFA;
+    color:#000000
+  }
+
+
+
+  .deco {
+  position: fixed;           /* remove from layout */
+  pointer-events: none;      /* don't block clicks */
+  color: rgba(255,255,255,0.12);
+  font-size: 6rem;           /* visual size */
+  z-index: 0;
+  transform: translateZ(0);
+}
+
+/* edge placement */
+.top-left    { top: 4vh; left: 3vw; top: 17vh; right: 5vw;}
+.bottom-right{ bottom: 4vh; right: 3vw; top: 19vh; margin-left: 30%; }
+.left-middle { top: 50vh; left: 10vw; transform: translateY(-50%); }
+.bottom-left {bottom: 4vh; right: 15vw; }
+
+/* ensure main content sits above decorative icons */
+.main-content { position: relative; z-index: 5; }
